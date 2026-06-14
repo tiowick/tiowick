@@ -1,10 +1,10 @@
 ## Olá eu sou o Jeferson Pimentel Sena 👋
 
 
-- 🔭 Hoje trabalho como Software Enginner
-- 👯 Contate-me por e-mail: Jefinho368@gmail.com
-- 😄 Engenheiro de Software
+- 🔭 Engenheiro de Software
+- 👯 Contate-me por e-mail: jefersonsena368@outlook.com
 
+- 🔭 Portfólio: https://portifoliojefersonsena.netlify.app/
 
 
  <br>
