@@ -11,7 +11,7 @@
   <img width="8" />
   <a href="https://www.instagram.com/jefersonsena__/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Instagram" /></a>
   <img width="8" />
-  <a href="mailto:SEU_EMAIL_AQUI"><img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Outlook" /></a>
+  <a href="mailto:jefersonsena368@outlook.com"><img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Outlook" /></a>
 </div>
 
 <br/>
