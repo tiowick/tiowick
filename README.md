@@ -1,40 +1,74 @@
-## Olá eu sou o Jeferson Pimentel Sena 👋
+<h1 align="center">Hey 👋 What's Up? I'm Jeferson Sena</h1>
 
+<p align="center">
+  <strong>Full Stack Software Engineer</strong> · C# / .NET · Go · Node.js / NestJS · Next.js · SQL Server & PostgreSQL
+</p>
 
-- 🔭 Engenheiro de Software
-- 👯 Contate-me por e-mail: jefersonsena368@outlook.com
+<br/>
 
-- 🔭 Portfólio: https://portifoliojefersonsena.netlify.app/
-
-
- <br>
-<div> 
-<!--    <img align="center" alt="jef-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="jef-Java" height="40" width="40" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg">
-   <img align="center" alt="jef-Mysql" height="40" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="jef-Spring" height="40" width="40" src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original.svg">
-  <img align="center" alt="jef-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="jef-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="jef-JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img align="center" alt="jef-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="jef-Android" height="40" width="40" src="https://github.com/devicons/devicon/blob/master/icons/android/android-original.svg">
- 
-     -->
-##
-<div>
-  <a href="https://www.instagram.com/jefersonsena__/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
-  </a>
-  <a href="mailto:jefinho368@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-  <a href="https://www.linkedin.com/in/jeferson-sena-ti/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-  <a href="https://api.whatsapp.com/send/?phone=71981859864&text&type=phone_number&app_absent=0" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank">
-  </a>
+<div align="center">
+  <a href="https://www.linkedin.com/in/jefersonsena-csharp-dotnet/" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="LinkedIn" /></a>
+  <img width="8" />
+  <a href="https://www.instagram.com/jefersonsena__/" target="_blank"><img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Instagram" /></a>
+  <img width="8" />
+  <a href="mailto:SEU_EMAIL_AQUI"><img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="Outlook" /></a>
 </div>
 
- 
+<br/>
 
+<p align="center">
+  Software Engineer with 6 years of experience designing and modernizing high-throughput enterprise and financial systems.<br/>
+  Focused on the Microsoft ecosystem (C#, ASP.NET Core, .NET Framework 4.8, SQL Server, T-SQL & Azure), distributed systems (Redis, RabbitMQ, Docker), and modern backend stacks (Go, Node.js/TypeScript).
+</p>
+
+<br/>
+
+<h3 align="center">🛠 Tech Stack</h3>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="50" alt="C#" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="50" alt=".NET" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=go" height="50" alt="Go" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts" height="50" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nestjs" height="50" alt="NestJS" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="50" alt="Next.js" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="React" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="50" alt="Tailwind CSS" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="50" alt="SQL Server" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="50" alt="PostgreSQL" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=redis" height="50" alt="Redis" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rabbitmq" height="50" alt="RabbitMQ" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="Docker" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="50" alt="Azure" />
+</div>
+
+<br/><br/>
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tiowick&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
+</div>
+
+<br/><br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tiowick/tiowick/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tiowick/tiowick/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/tiowick/tiowick/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  </picture>
+</div>
